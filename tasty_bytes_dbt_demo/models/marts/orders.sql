@@ -17,7 +17,7 @@ SELECT
     cl.customer_id,
     cl.first_name,
     cl.last_name,
-    cl.e_mail,
+    cl.email_address AS e_mail,
     cl.phone_number,
     cl.children_count,
     cl.gender,
