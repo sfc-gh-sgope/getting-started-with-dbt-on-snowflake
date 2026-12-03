@@ -304,7 +304,7 @@ sources:
       description: ''
     - name: BIRTHDAY_DATE
       description: ''
-    - name: E_MAIL
+    - name: EMAIL_ADDRESS
       description: ''
     - name: PHONE_NUMBER
       description: ''
